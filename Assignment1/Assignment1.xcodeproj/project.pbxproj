@@ -22,6 +22,8 @@
 		3F9119853079966A00794D4E /* SessionDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F9119813079966A00794D4E /* SessionDetailsViewController.swift */; };
 		3F9119863079966A00794D4E /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F9119823079966A00794D4E /* HomeViewController.swift */; };
 		3FE10E4430B0A36100AD6F2C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 3FE10E4630B0A36100AD6F2C /* Localizable.strings */; };
+		3FFA252330CBBEA0009E73E1 /* StudyBuddy.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 3FFA252130CBBEA0009E73E1 /* StudyBuddy.xcdatamodeld */; };
+		3FFA252530CBBFFF009E73E1 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FFA252430CBBFFF009E73E1 /* PersistenceController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -67,6 +69,8 @@
 		3FE10E4530B0A36100AD6F2C /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		3FE10E4730B0A38300AD6F2C /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/Localizable.strings; sourceTree = "<group>"; };
 		3FE10E4830B0A38400AD6F2C /* fr-CA */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "fr-CA"; path = "fr-CA.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		3FFA252230CBBEA0009E73E1 /* StudyBuddy.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = StudyBuddy.xcdatamodel; sourceTree = "<group>"; };
+		3FFA252430CBBFFF009E73E1 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -97,6 +101,7 @@
 		3F7C3D4D30753089009978B5 = {
 			isa = PBXGroup;
 			children = (
+				3FFA252130CBBEA0009E73E1 /* StudyBuddy.xcdatamodeld */,
 				3FE10E4630B0A36100AD6F2C /* Localizable.strings */,
 				3F7C3D5830753089009978B5 /* Assignment1 */,
 				3F7C3D6F30753090009978B5 /* Assignment1Tests */,
@@ -119,6 +124,7 @@
 			isa = PBXGroup;
 			children = (
 				3F340B9B3079A91300FE5D1E /* Main.storyboard */,
+				3FFA252430CBBFFF009E73E1 /* PersistenceController.swift */,
 				3F9119823079966A00794D4E /* HomeViewController.swift */,
 				3F9119813079966A00794D4E /* SessionDetailsViewController.swift */,
 				3F91197F3079966900794D4E /* AddSessionViewController.swift */,
@@ -126,10 +132,10 @@
 				3F55403130798B11007431D3 /* StudySession.swift */,
 				3F7C3D5930753089009978B5 /* AppDelegate.swift */,
 				3F7C3D5B30753089009978B5 /* SceneDelegate.swift */,
+				3F55402F307989F3007431D3 /* SessionStore.swift */,
 				3F7C3D6230753090009978B5 /* Assets.xcassets */,
 				3F7C3D6430753090009978B5 /* LaunchScreen.storyboard */,
 				3F7C3D6730753090009978B5 /* Info.plist */,
-				3F55402F307989F3007431D3 /* SessionStore.swift */,
 			);
 			path = Assignment1;
 			sourceTree = "<group>";
@@ -293,6 +299,8 @@
 				3F9119833079966A00794D4E /* AddSessionViewController.swift in Sources */,
 				3F9119853079966A00794D4E /* SessionDetailsViewController.swift in Sources */,
 				3F9119863079966A00794D4E /* HomeViewController.swift in Sources */,
+				3FFA252330CBBEA0009E73E1 /* StudyBuddy.xcdatamodeld in Sources */,
+				3FFA252530CBBFFF009E73E1 /* PersistenceController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -653,6 +661,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		3FFA252130CBBEA0009E73E1 /* StudyBuddy.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				3FFA252230CBBEA0009E73E1 /* StudyBuddy.xcdatamodel */,
+			);
+			currentVersion = 3FFA252230CBBEA0009E73E1 /* StudyBuddy.xcdatamodel */;
+			path = StudyBuddy.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 3F7C3D4E30753089009978B5 /* Project object */;
 }

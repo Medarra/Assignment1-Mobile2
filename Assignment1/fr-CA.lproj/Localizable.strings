@@ -31,3 +31,11 @@
 "study_members" = "Participants :";
 
 "ok" = "D'accord";
+
+"location" = "Emplacement:";
+"select_location_map" = "Sélectionner l’emplacement sur la carte...";
+"fetching_address" = "Récupération de l’adresse...";
+"unknown_location" = "Emplacement inconnu";
+
+"study_location" = "Lieu de l’étude";
+"no_location_selected" = "Aucun emplacement sélectionné";

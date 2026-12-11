@@ -16,10 +16,12 @@ class SessionDetailsViewController: UIViewController {
     @IBOutlet var timeLabel : UILabel!
     @IBOutlet var dateLabel : UILabel!
     @IBOutlet var memberLabel : UILabel!
+    @IBOutlet var locationLabel: UILabel!
     @IBOutlet var topicTitle : UILabel!
     @IBOutlet var timeTitle : UILabel!
     @IBOutlet var dateTitle : UILabel!
     @IBOutlet var memberTitle : UILabel!
+    @IBOutlet var locationTitle: UILabel!
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -37,12 +39,11 @@ class SessionDetailsViewController: UIViewController {
         timeTitle.text = NSLocalizedString("study_time", comment: "")
         dateTitle.text = NSLocalizedString("study_date", comment: "")
         memberTitle.text = NSLocalizedString("study_members", comment: "")
+        locationTitle.text = NSLocalizedString("study_location", comment: "")
         
         // Call SessionStore's session function at the received index
         let session = SessionStore.shared.session(at: index!)
         
-
- 
         // Format date to put into string
         let formatter = DateFormatter()
         formatter.dateStyle = .medium
@@ -55,5 +56,12 @@ class SessionDetailsViewController: UIViewController {
         timeLabel.text = session.time
         dateLabel.text = dateString
         memberLabel.text = session.members.joined(separator: ", ")
+        
+        if let savedLocation = session.location, !savedLocation.isEmpty{
+            locationLabel.text = savedLocation
+        }
+        else{
+            locationLabel.text = NSLocalizedString("no_location_selected", comment: "")
+        }
     }
 }

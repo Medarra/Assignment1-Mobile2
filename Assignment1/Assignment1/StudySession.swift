@@ -12,4 +12,5 @@ struct StudySession {
     var topic: String
     var time: String
     var members: [String]
+    var location: String?   //Holds address from Google REST API
 }

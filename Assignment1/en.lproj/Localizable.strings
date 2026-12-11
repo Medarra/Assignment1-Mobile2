@@ -33,3 +33,11 @@
 "study_members" = "Study Members:";
 
 "ok" = "OK";
+
+"location" = "Location:";
+"select_location_map" = "Select location on map...";
+"fetching_address" = "Fetching address...";
+"unknown_location" = "Unknown location";
+
+"study_location" = "Study Location:";
+"no_location_selected" = "No location selected";

@@ -32,3 +32,11 @@
 "study_members" = "Deelnemers aan de Studiesessie:";
 
 "ok" = "Oké";
+
+"location" = "Locatie:";
+"select_location_map" = "Selecteer locatie op de kaart...";
+"fetching_address" = "Adres ophalen...";
+"unknown_location" = "Onbekende locatie";
+
+"study_location" = "Studielocatie";
+"no_location_selected" = "Geen locatie geselecteerd";

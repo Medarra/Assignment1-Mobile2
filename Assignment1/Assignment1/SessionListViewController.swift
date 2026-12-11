@@ -46,7 +46,7 @@ class SessionListViewController: UIViewController, UITableViewDataSource, UITabl
     //Navigating to the Session Details of a particular session.
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
-        let selectedSession = SessionStore.shared.session(at: indexPath.row)
+        //let selectedSession = SessionStore.shared.session(at: indexPath.row)
         
         
         let detailsVC = storyboard!.instantiateViewController(withIdentifier: "SessionDetailsViewController") as! SessionDetailsViewController

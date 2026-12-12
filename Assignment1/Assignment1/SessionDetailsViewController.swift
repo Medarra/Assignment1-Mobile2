@@ -10,7 +10,6 @@ import UIKit
 class SessionDetailsViewController: UIViewController {
 
     var session: StudySession?
-    @IBOutlet var tableView : UITableView!
     @IBOutlet var detailsLabel: UILabel!
     @IBOutlet var topicLabel : UILabel!
     @IBOutlet var timeLabel : UILabel!
@@ -27,7 +26,7 @@ class SessionDetailsViewController: UIViewController {
         super.viewDidLoad()
     
         
-        // Store received session from list view
+        // Check that a session was received from the list view
         guard let selectedSession = session else {
             return
         }
@@ -52,6 +51,7 @@ class SessionDetailsViewController: UIViewController {
         dateLabel.text = dateString
         memberLabel.text = selectedSession.members.joined(separator: ", ")
         
+        // Display saved location or a default message
         if let savedLocation = selectedSession.location, !savedLocation.isEmpty{
             locationLabel.text = savedLocation
         }

@@ -135,7 +135,7 @@ class AddSessionViewController: UIViewController, MKMapViewDelegate {
                         annotation.title = NSLocalizedString("unknown_location", comment: "")
                     }
                 }
-            } catch{
+            } catch {
                 print("JSON Parsing Exception: \(error.localizedDescription)")
             }
         }
@@ -154,7 +154,6 @@ class AddSessionViewController: UIViewController, MKMapViewDelegate {
                 message: NSLocalizedString("fill_fields", comment: ""),
                 preferredStyle: .alert
             )
-            //alert.addAction(UIAlertAction(title:"OK", style: .default))
             alert.addAction(UIAlertAction(
                 title: NSLocalizedString("ok", comment: "Alert confirmation button"),
                 style: .default

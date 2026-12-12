@@ -37,7 +37,7 @@ class SessionListViewController: UIViewController, UITableViewDataSource, UITabl
     
     // Function to setup our session sort menu
     private func setupSortMenu() {
-        // Create menu options and use weak self to not keep this entire viewcontroler alive
+        // Create menu options for sorting by date or subject
         let sortByDate = UIAction(title: "Date") { _ in
             self.currentSort = .date
             self.refreshSessions()
@@ -62,7 +62,8 @@ class SessionListViewController: UIViewController, UITableViewDataSource, UITabl
         // Copy the sessions from data store
         sortedSessions = SessionStore.shared.sessions
         
-        // Sort displayed sessions based on selected option -- Sorce used for .sort: https://www.hackingwithswift.com/example-code/arrays/how-to-sort-an-array-using-sort
+        // Sort displayed sessions based on selected option
+        // Reference: https://www.hackingwithswift.com/example-code/arrays/how-to-sort-an-array-using-sort
         switch currentSort {
         case .original:
             break
@@ -77,7 +78,7 @@ class SessionListViewController: UIViewController, UITableViewDataSource, UITabl
             }
         }
         
-        // Refrsh table after changing order
+        // Refrsh table after changing sorting order
         tableView.reloadData()
     }
 
@@ -87,10 +88,7 @@ class SessionListViewController: UIViewController, UITableViewDataSource, UITabl
         refreshSessions()
     }
 
-    //Grabbing the Datax
-
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        //return SessionStore.shared.sessions.count
         return sortedSessions.count
     }
 

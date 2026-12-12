@@ -9,7 +9,7 @@ import UIKit
 
 class SessionDetailsViewController: UIViewController {
 
-    var sessionIndex: Int?
+    var session: StudySession?
     @IBOutlet var tableView : UITableView!
     @IBOutlet var detailsLabel: UILabel!
     @IBOutlet var topicLabel : UILabel!
@@ -27,10 +27,8 @@ class SessionDetailsViewController: UIViewController {
         super.viewDidLoad()
     
         
-        // Store received value from list view
-        let index = sessionIndex
-        // Check if received index is nil - if so return
-        if index == nil {
+        // Store received session from list view
+        guard let selectedSession = session else {
             return
         }
         
@@ -41,23 +39,20 @@ class SessionDetailsViewController: UIViewController {
         memberTitle.text = NSLocalizedString("study_members", comment: "")
         locationTitle.text = NSLocalizedString("study_location", comment: "")
         
-        // Call SessionStore's session function at the received index
-        let session = SessionStore.shared.session(at: index!)
-        
         // Format date to put into string
         let formatter = DateFormatter()
         formatter.dateStyle = .medium
         formatter.timeStyle = .none
 
-        let dateString = formatter.string(from: session.date)
+        let dateString = formatter.string(from: selectedSession.date)
         
         // Display session details
-        topicLabel.text = session.topic
-        timeLabel.text = session.time
+        topicLabel.text = selectedSession.topic
+        timeLabel.text = selectedSession.time
         dateLabel.text = dateString
-        memberLabel.text = session.members.joined(separator: ", ")
+        memberLabel.text = selectedSession.members.joined(separator: ", ")
         
-        if let savedLocation = session.location, !savedLocation.isEmpty{
+        if let savedLocation = selectedSession.location, !savedLocation.isEmpty{
             locationLabel.text = savedLocation
         }
         else{
